@@ -9,7 +9,7 @@ forests, same as ..F (= forest). The game now itself uses only ..F,
 but ..W are also supported. Probably for compatibility with maps
 made with previous Map Editor version. 
 
-## **HEAD** section
+## **HEADER** section
 
 ### price_group_state
 
@@ -106,7 +106,7 @@ Reveal Map -> (nation), in which case it will be set to the index
 of that nation. In that situation, each turn, its value will be
 copied into the `curr_nation_map_view` field.
 
-## **TRIBE** section
+## **DWELLING** section
 
 ### growth_counter
 
@@ -138,7 +138,7 @@ free brave. This will go up whether the attack on the dwelling
 succeeds or not. Not sure, but it may also decrease by 2 occasionally,
 maybe when the brave attacks a colony?
 
-## **INDIAN** section
+## **TRIBE** section
 
 ### horse_herds / horse_breeding
 
@@ -238,7 +238,7 @@ adjacent 4x4 section via either ocean (first map) or land (second
 map). The definition of "connected" is a bit complicated and is
 described in detail further below.
 
-As speculation, these maps are likely used to aid in AI path
+These maps are used to aid in AI path
 finding by speeding up the computation using partially
 pre-computed results.
 
@@ -282,7 +282,7 @@ between quads. Moreover, the game orders them from 1-4 as shown
 above: tile 1 gets first priority, then 2, etc. What are these
 center tiles used for? When computing a path to or from a quad,
 we need to first choose an single tile from which to start/end.
-If we are computing the sea land connectivity, then we are inter-
+If we are computing the sea lane connectivity, then we are inter-
 ested in water tiles, and so we iterate through the four center
 tiles (starting at 1) and pick the first tile that contains water
 and which is a part of region_id=1 (sea lane). If none of the
@@ -392,3 +392,15 @@ original game, ships cannot enter inland lake tiles (that is,
 they can only enter ocean tiles that have connectivity to either
 the left or right edge of the map). Hence, it is only necessary
 to compute connectivity of sea-lane-connected tiles.
+
+## Source-based clarifications
+
+The prime resource seed is stored as a 16-bit value. The saved zoom
+level is also a 16-bit value. The UNIT timer is overloaded: it is
+used for pioneer work, sea voyages, ship repairs, and other unit
+state, rather than exclusively for work duration.
+
+The reconstructed source declares the dwelling alarm pairs as
+16-bit signed values. The byte-level interpretation above is
+retained as an experimental observation, not a confirmed layout
+of independent variables.
