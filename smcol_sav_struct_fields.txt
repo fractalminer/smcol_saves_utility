@@ -1,532 +1,533 @@
-JSON path	Description
-HEADER.colonize	a constant string
-HEADER.unknown00	
-HEADER.map_size_x	map size x
-HEADER.map_size_y	map size y
-HEADER.tutorial_help.hint_pioneer	Triggered the first time a pioneer asks for orders, gives hints regarding pioneers and colony placement.
-HEADER.tutorial_help.hint_soldier	Triggered the first time a soldier asks for orders.
-HEADER.tutorial_help.unknown02	
-HEADER.tutorial_help.hint_new_colonist_in_colony	Message shown the first time a new colonist arrives in a colony (typically from Europe, via ship).
-HEADER.tutorial_help.hint_food_deficit	Shown in a colony the first time there is a food deficit.
-HEADER.tutorial_help.hint_harbor	Hint message that appears the first time a ship arrives in harbor.
-HEADER.tutorial_help.unknown06	
-HEADER.tutorial_help.hint_native_convert	Triggered on first native convert (due to a mission), explains what a convert is.
-HEADER.unknown03	
-HEADER.game_flags_1.independence_declared	independence declared
-HEADER.game_flags_1.deploy_intervention_force	When true, a segment of the intervention force will be deployed each turn until it has all arrived.
-HEADER.game_flags_1.independence_war_intro	Gave the player some hint messages regarding the war of independence.  Happens on the second turn after declaration.
-HEADER.game_flags_1.won_independence	won independence
-HEADER.game_flags_1.score_sequence_done	Gets set to true after the final score is computed, recorded, and the player is shown their rankings.
-HEADER.game_flags_1.ref_will_forfeight	When true, the REF forces are considered to have been defeated, even if there are some remaining.
-HEADER.game_flags_1.ref_captured_colony	Seems to be set the first time the REF captures a colony, but not sure of its purpose.
-HEADER.game_flags_1.tutorial_hints	tutorial hints
-HEADER.game_flags_1.disable_water_color_cycling	disable water color cycling
-HEADER.game_flags_1.combat_analysis	combat analysis
-HEADER.game_flags_1.autosave	autosave
-HEADER.game_flags_1.end_of_turn	end of turn
-HEADER.game_flags_1.fast_piece_slide	fast piece slide
-HEADER.game_flags_1.cheats_enabled	cheats enabled
-HEADER.game_flags_1.show_foreign_moves	show foreign moves
-HEADER.game_flags_1.show_indian_moves	show indian moves
-HEADER.colony_report_options_to_disable.labels_on_cargo_and_terrain	labels on cargo and terrain
-HEADER.colony_report_options_to_disable.labels_on_buildings	labels on buildings
-HEADER.colony_report_options_to_disable.report_new_cargos_available	report new cargos available
-HEADER.colony_report_options_to_disable.report_inefficient_government	report inefficient government
-HEADER.colony_report_options_to_disable.report_tools_needed_for_production	report tools needed for production
-HEADER.colony_report_options_to_disable.report_raw_materials_shortages	report raw materials shortages
-HEADER.colony_report_options_to_disable.report_food_shortages	report food shortages
-HEADER.colony_report_options_to_disable.report_when_colonists_trained	report when colonists trained
-HEADER.colony_report_options_to_disable.report_sons_of_liberty_membership	report sons of liberty membership
-HEADER.colony_report_options_to_disable.report_rebel_majorities	report rebel majorities
-HEADER.colony_report_options_to_disable.unused03	
-HEADER.game_flags_2.how_to_win	Set to true after showing the message that gets displayed after the player re-captures a colony from the REF, which explains how to win.
-HEADER.game_flags_2.background_music	background music
-HEADER.game_flags_2.event_music	event music
-HEADER.game_flags_2.sound_effects	sound effects
-HEADER.game_flags_2.hint_how_to_move_ship	Initial hint on how to move the first ship on first turn.
-HEADER.game_flags_2.unknown_hint01	
-HEADER.game_flags_2.hint_lumber_abundance	Message saying that there is an abundance of lumber in the area and so it is a good spot for a colony.
-HEADER.game_flags_2.hint_colony_view	Initial intro message upon opening first colony screen.
-HEADER.game_flags_2.hint_dock_units_waiting	Hint saying that there are units waiting on the dock and how to fetch them.
-HEADER.game_flags_2.hint_full_cargo	Message shown when a full cargo of something is reached in a colony, explaining how to take it to Europe to sell it.
-HEADER.game_flags_2.hint_build_stockade	Message shown the first time a colony population hits three, instructing on how to build a Stockade.
-HEADER.game_flags_2.hint_free_colonist	Shown the first time a Free Colonist asks for orders, explains that he can be moved into a native village to gain a specialty.
-HEADER.game_flags_2.unknown_hint08	
-HEADER.game_flags_2.unknown_hint09	
-HEADER.game_flags_2.hint_ship_valuable	Message saying 'Our ship is one of our most valuable units...'
-HEADER.game_flags_2.hint_ship_in_colony	Message about cargo the first time a ship arrives in a colony.
-HEADER.america_map	america map
-HEADER.year	year
-HEADER.season	season
-HEADER.turn	turn
-HEADER.tile_selection_mode	tile selection mode
-HEADER.active_unit	index of an active unit in UNITs section, or -1 if none.
-HEADER.nation_turn	nation turn
-HEADER.curr_nation_map_view	curr nation map view
-HEADER.human_player	human player
-HEADER.dwelling_count	tribes count, saving to meta for later use
-HEADER.unit_count	units count, saving to meta for later use
-HEADER.colony_count	colonies count, saving to meta for later use
-HEADER.trade_route_count	trade route count
-HEADER.show_entire_map	show entire map
-HEADER.fixed_nation_map_view	Set only if a specific nation is chosen from the Cheat->Reveal Map menu; otherwise None
-HEADER.difficulty	difficulty
-HEADER.year_high	Political event state before independence; century of declaration afterwards.
-HEADER.year_low	Political event state before independence; year within century of declaration afterwards.
-HEADER.founding_father	Owning nation for each Founding Father.
-HEADER.game_in_progress	game in progress
-HEADER.human_turn_active	human turn active
-HEADER.end_of_turn_sign	end of turn sign
-HEADER.war_started	war started
-HEADER.rebel_sentiment_report	0-100, displayed in continental congress report for all players.
-HEADER.mother_country	mother country
-HEADER.intervention_nation	intervention nation
-HEADER.mercenary_nation	mercenary nation
-HEADER.last_reported_rebel_sentiment	Most recent reported rebel sentiment divided by 10.  Likely used to schedule notifications about changes in rebel sentiment.
-HEADER.expeditionary_force.regulars	regulars
-HEADER.expeditionary_force.dragoons	dragoons
-HEADER.expeditionary_force.man-o-wars	man-o-wars
-HEADER.expeditionary_force.artillery	artillery
-HEADER.backup_force.regulars	regulars
-HEADER.backup_force.dragoons	dragoons
-HEADER.backup_force.man-o-wars	man-o-wars
-HEADER.backup_force.artillery	artillery
-HEADER.price_group_state.unused1	the game updates these, but they appear otherwise unused.
-HEADER.price_group_state.rum	used as part of rum's internal price group state.
-HEADER.price_group_state.cigars	used as part of cigars' internal price group state.
-HEADER.price_group_state.cloth	used as part of cloth's internal price group state.
-HEADER.price_group_state.coats	used as part of coats' internal price group state.
-HEADER.price_group_state.unused2	the game updates these, but they appear otherwise unused.
-HEADER.event.discovery_of_the_new_world	discovery of the new world
-HEADER.event.building_a_colony	building a colony
-HEADER.event.meeting_the_natives	meeting the natives
-HEADER.event.the_aztec_empire	the aztec empire
-HEADER.event.the_inca_nation	the inca nation
-HEADER.event.discovery_of_the_pacific_ocean	discovery of the pacific ocean
-HEADER.event.entering_indian_village	entering indian village
-HEADER.event.the_fountain_of_youth	the fountain of youth
-HEADER.event.cargo_from_the_new_world	cargo from the new world
-HEADER.event.meeting_fellow_europeans	meeting fellow europeans
-HEADER.event.colony_burning	colony burning
-HEADER.event.colony_destroyed	colony destroyed
-HEADER.event.indian_raid	indian raid
-HEADER.event.woodcut14	woodcut14
-HEADER.event.woodcut15	woodcut15
-HEADER.event.woodcut16	woodcut16
-HEADER.unknown05	
-PLAYER.name	name
-PLAYER.country_name	country name
-PLAYER.player_flags.unknown06a	
-PLAYER.player_flags.named_new_world	the country_name field has been populated; only used for human player.
-PLAYER.control	control
-PLAYER.founded_colonies	Number of colony names consumed.
-OTHER.map_center_x	map center x
-OTHER.map_center_y	map center y
-OTHER.zoom	zoom
-COLONY.x, y	x, y
-COLONY.name	name
-COLONY.nation_id	nation id
-COLONY.ai_flags	ai flags
-COLONY.colony_flags.tory_uprising	set when there is a Tory Uprising in a colony so that it won't happen again in that colony.
-COLONY.colony_flags.level2_sol_bonus	received at 100% SoL membership.
-COLONY.colony_flags.level1_sol_bonus	received at 50% SoL membership.
-COLONY.colony_flags.inefficient_govt_notified	The player has been notified that this colony has an inefficient government.
-COLONY.colony_flags.unknown04	
-COLONY.colony_flags.unknown05	
-COLONY.colony_flags.port_colony	True when the colony has sea lane access.
-COLONY.colony_flags.construction_complete_blinking	construction complete blinking
-COLONY.ai_plan_flags	ai plan flags
-COLONY.desired_defenders_threat	desired defenders threat
-COLONY.population	population
-COLONY.occupation	occupation
-COLONY.profession	profession
-COLONY.teaching_progress.dur_1	dur 1
-COLONY.teaching_progress.dur_2	dur 2
-COLONY.tiles.tile_N	tile N
-COLONY.tiles.tile_E	tile E
-COLONY.tiles.tile_S	tile S
-COLONY.tiles.tile_W	tile W
-COLONY.tiles.tile_NW	tile NW
-COLONY.tiles.tile_NE	tile NE
-COLONY.tiles.tile_SE	tile SE
-COLONY.tiles.tile_SW	tile SW
-COLONY.other_worker_slots	other worker slots
-COLONY.buildings.fortification	fortification
-COLONY.buildings.armory	armory
-COLONY.buildings.docks	docks
-COLONY.buildings.town_hall	town hall
-COLONY.buildings.schoolhouse	schoolhouse
-COLONY.buildings.warehouse	warehouse
-COLONY.buildings.unused05a	
-COLONY.buildings.stables	stables
-COLONY.buildings.custom_house	custom house
-COLONY.buildings.printing_press	printing press
-COLONY.buildings.weavers_house	weavers house
-COLONY.buildings.tobacconists_house	tobacconists house
-COLONY.buildings.rum_distillers_house	rum distillers house
-COLONY.buildings.capitol (unused)	
-COLONY.buildings.fur_traders_house	fur traders house
-COLONY.buildings.carpenters_shop	carpenters shop
-COLONY.buildings.church	church
-COLONY.buildings.blacksmiths_house	blacksmiths house
-COLONY.buildings.unused05b	
-COLONY.custom_house_flags.food	food
-COLONY.custom_house_flags.sugar	sugar
-COLONY.custom_house_flags.tobacco	tobacco
-COLONY.custom_house_flags.cotton	cotton
-COLONY.custom_house_flags.furs	furs
-COLONY.custom_house_flags.lumber	lumber
-COLONY.custom_house_flags.ore	ore
-COLONY.custom_house_flags.silver	silver
-COLONY.custom_house_flags.horses	horses
-COLONY.custom_house_flags.rum	rum
-COLONY.custom_house_flags.cigars	cigars
-COLONY.custom_house_flags.cloth	cloth
-COLONY.custom_house_flags.coats	coats
-COLONY.custom_house_flags.trade_goods	trade goods
-COLONY.custom_house_flags.tools	tools
-COLONY.custom_house_flags.muskets	muskets
-COLONY.ai_idle_turns	ai idle turns
-COLONY.wanted_goods	wanted goods
-COLONY.desired_defenders	desired defenders
-COLONY.turns_since_ship	turns since ship
-COLONY.colony_changed	colony changed
-COLONY.hammers	hammers
-COLONY.building_in_production	building in production
-COLONY.warehouse_level	normally can be 0, 1 (for wh) or 2 (for wh exp), but can be manually set to any value
-COLONY.capitols	capitols
-COLONY.depletion_counter	when this hits 50 the silver/minerals resources being worked in the colony will deplete.
-COLONY.bonus_hammers	bonus hammers
-COLONY.stock.food	food
-COLONY.stock.sugar	sugar
-COLONY.stock.tobacco	tobacco
-COLONY.stock.cotton	cotton
-COLONY.stock.furs	furs
-COLONY.stock.lumber	lumber
-COLONY.stock.ore	ore
-COLONY.stock.silver	silver
-COLONY.stock.horses	horses
-COLONY.stock.rum	rum
-COLONY.stock.cigars	cigars
-COLONY.stock.cloth	cloth
-COLONY.stock.coats	coats
-COLONY.stock.trade_goods	trade goods
-COLONY.stock.tools	tools
-COLONY.stock.muskets	muskets
-COLONY.population_on_map.for english	for english
-COLONY.population_on_map.for french	for french
-COLONY.population_on_map.for spanish	for spanish
-COLONY.population_on_map.for dutch	for dutch
-COLONY.fortification_on_map.for english	for english
-COLONY.fortification_on_map.for french	for french
-COLONY.fortification_on_map.for spanish	for spanish
-COLONY.fortification_on_map.for dutch	for dutch
-COLONY.rebel_dividend	rebel dividend
-COLONY.rebel_divisor	rebel divisor
-UNIT.x, y	x, y
-UNIT.type	type
-UNIT.nation_info.nation_id	nation id
-UNIT.nation_info.vis_to_english	vis to english
-UNIT.nation_info.vis_to_french	vis to french
-UNIT.nation_info.vis_to_spanish	vis to spanish
-UNIT.nation_info.vis_to_dutch	vis to dutch
-UNIT.unit_flags.unknown15a	
-UNIT.unit_flags.damaged	Applies to artillery and ships.
-UNIT.moves	'moves' count already made. One 'move' is one move by road
-UNIT.origin_settlement	origin settlement
-UNIT.ai_plan_mode	Unit planning modes flag character (ASCII). Holds 'E' when unit is in goto mode to Europe.
-UNIT.orders	orders
-UNIT.goto_x	goto x
-UNIT.goto_y	goto y
-UNIT.goto_last_moved_attempted	For a human unit with either Goto orders or Trade Route orders, OR for AI units, this gives the direction that the unit last moved OR at least attempted to move (e.g. maybe it ran out of movement points so not actually moved). When it didn't even attempt to move, it will be 'center'.
-UNIT.holds_occupied	holds occupied
-UNIT.cargo_items.cargo_1	cargo 1
-UNIT.cargo_items.cargo_2	cargo 2
-UNIT.cargo_hold	last number contains pioneer tool count.
-UNIT.unit_timer	Overloaded work, voyage, repair, conversion or native AI timer.
-UNIT.auxiliary_data	May contain unit profession, treasure amount, or trade route state. See supplemental-info.md for info for details.
-UNIT.transport_chain.next_unit_idx	next unit idx
-UNIT.transport_chain.prev_unit_idx	prev unit idx
-NATION.nation_flags.unknown19a	
-NATION.nation_flags.granted_independence	for AI players when they are granted independence.
-NATION.nation_flags.promoted_continental_units	This gets set when units are promoted to continental status, which happens on the turn after declaration. If it is set manually before that time then the promotion will be skipped.
-NATION.nation_flags.unknown19b	
-NATION.nation_flags.immigration_started	set to true when the first immigrant appears on the dock from cross production. Not clear what the use is.
-NATION.nation_flags.unknown19c	
-NATION.tax_rate	tax rate
-NATION.recruit	recruit
-NATION.grants_taken	grants taken
-NATION.recruit_count	recruit count
-NATION.founding_fathers.adam_smith	adam smith
-NATION.founding_fathers.jakob_fugger	jakob fugger
-NATION.founding_fathers.peter_minuit	peter minuit
-NATION.founding_fathers.peter_stuyvesant	peter stuyvesant
-NATION.founding_fathers.jan_de_witt	jan de witt
-NATION.founding_fathers.ferdinand_magellan	ferdinand magellan
-NATION.founding_fathers.francisco_coronado	francisco coronado
-NATION.founding_fathers.hernando_de_soto	hernando de soto
-NATION.founding_fathers.henry_hudson	henry hudson
-NATION.founding_fathers.sieur_de_la_salle	sieur de la salle
-NATION.founding_fathers.hernan_cortes	hernan cortes
-NATION.founding_fathers.george_washington	george washington
-NATION.founding_fathers.paul_revere	paul revere
-NATION.founding_fathers.francis_drake	francis drake
-NATION.founding_fathers.john_paul_jones	john paul jones
-NATION.founding_fathers.thomas_jefferson	thomas jefferson
-NATION.founding_fathers.pocahontas	pocahontas
-NATION.founding_fathers.thomas_paine	thomas paine
-NATION.founding_fathers.simon_bolivar	simon bolivar
-NATION.founding_fathers.benjamin_franklin	benjamin franklin
-NATION.founding_fathers.william_brewster	william brewster
-NATION.founding_fathers.william_penn	william penn
-NATION.founding_fathers.jean_de_brebeuf	jean de brebeuf
-NATION.founding_fathers.juan_de_sepulveda	juan de sepulveda
-NATION.founding_fathers.bartolme_de_las_casas	bartolme de las casas
-NATION.founding_fathers.unknown00	
-NATION.padding_0b	
-NATION.liberty_bells_total	liberty bells total
-NATION.liberty_bells_last_turn	liberty bells last turn
-NATION.last_tax_delta	last tax delta
-NATION.next_founding_father	index of founding father currently in progress, or -1 if none.
-NATION.founding_father_count	founding father count
-NATION.padding_15	
-NATION.prob_founding_father_count_end	prob founding father count end
-NATION.villages_burned	villages burned
-NATION.rebel_sentiment	0-100, rebel sentiment for nation. Computed each turn, but appears unused; instead rebel_sentiment_report in the header is used for all nations.
-NATION.total_rebels_last_report	Tracks the last rebel count reported for the nation when it is AI (only).  After the AI nation is granted independence this stops getting updated. Note this is only for reporting; the actual value is likely computed from rebel_sentiment.
-NATION.unknown23a	
-NATION.padding_1d	
-NATION.artillery_bought_count	artillery bought count
-NATION.boycott_bitmap.food	food
-NATION.boycott_bitmap.sugar	sugar
-NATION.boycott_bitmap.tobacco	tobacco
-NATION.boycott_bitmap.cotton	cotton
-NATION.boycott_bitmap.furs	furs
-NATION.boycott_bitmap.lumber	lumber
-NATION.boycott_bitmap.ore	ore
-NATION.boycott_bitmap.silver	silver
-NATION.boycott_bitmap.horses	horses
-NATION.boycott_bitmap.rum	rum
-NATION.boycott_bitmap.cigars	cigars
-NATION.boycott_bitmap.cloth	cloth
-NATION.boycott_bitmap.coats	coats
-NATION.boycott_bitmap.trade_goods	trade goods
-NATION.boycott_bitmap.tools	tools
-NATION.boycott_bitmap.muskets	muskets
-NATION.royal_money	King's budget for expeditionary force expansion. Increased each turn as well as through tax revenue; a new unit is added when it reaches 1800.
-NATION.player_total_income	Cumulative after-tax income for player. Never decreases. Might be unused.
-NATION.gold	gold
-NATION.current_crosses	current crosses
-NATION.needed_crosses	needed crosses
-NATION.point_return_from_europe	point return from europe
-NATION.relation_by_nations.attitude?	
-NATION.relation_by_nations.status	status
-NATION.relation_by_nations.irritated_by_piracy	irritated by piracy
-NATION.relation_by_indian.attitude?	
-NATION.relation_by_indian.status	status
-NATION.relation_by_indian.unused	
-NATION.diplomacy_timers	diplomacy timers
-NATION.nation_seed	nation seed
-NATION.nation_seed_increment	nation seed increment
-NATION.last_colony_founding_turn	last colony founding turn
-NATION.artillery_credit	artillery credit
-NATION.musket_reserve	musket reserve
-NATION.horse_reserve	horse reserve
-NATION.trade.euro_price	euro price
-NATION.trade.intrinsic_volume.food	food
-NATION.trade.intrinsic_volume.sugar	sugar
-NATION.trade.intrinsic_volume.tobacco	tobacco
-NATION.trade.intrinsic_volume.cotton	cotton
-NATION.trade.intrinsic_volume.furs	furs
-NATION.trade.intrinsic_volume.lumber	lumber
-NATION.trade.intrinsic_volume.ore	ore
-NATION.trade.intrinsic_volume.silver	silver
-NATION.trade.intrinsic_volume.horses	horses
-NATION.trade.intrinsic_volume.rum	rum
-NATION.trade.intrinsic_volume.cigars	cigars
-NATION.trade.intrinsic_volume.cloth	cloth
-NATION.trade.intrinsic_volume.coats	coats
-NATION.trade.intrinsic_volume.trade_goods	trade goods
-NATION.trade.intrinsic_volume.tools	tools
-NATION.trade.intrinsic_volume.muskets	muskets
-NATION.trade.gold	gold
-NATION.trade.tons_traded	tons traded
-NATION.trade.tons_traded2	tons traded2
-DWELLING.x, y	x, y
-DWELLING.nation_id	nation id
-DWELLING.BLCS.brave_missing	brave missing
-DWELLING.BLCS.learned	learned
-DWELLING.BLCS.capital	capital
-DWELLING.BLCS.scouted	scouted
-DWELLING.BLCS.unused09	
-DWELLING.population	population
-DWELLING.mission.nation_id	nation id
-DWELLING.mission.expert	expert
-DWELLING.mission.unknown	
-DWELLING.growth_counter	growth counter
-DWELLING.refused	Refusal state; exact semantics unresolved.
-DWELLING.last_bought	last bought
-DWELLING.last_sold	last sold
-DWELLING.alarm.friction	friction
-DWELLING.alarm.attacks	attacks
-TRIBE.capitol (x, y)	capitol (x, y)
-TRIBE.tech	tech
-TRIBE.tribe_flags.unknown01	
-TRIBE.tribe_flags.joined_ref	The tribe has joined forces with the REF.
-TRIBE.tribe_flags.unknown02	
-TRIBE.tribe_flags.extinct	extinct
-TRIBE.unknown31b	
-TRIBE.muskets	not including muskets equipped by braves
-TRIBE.horse_herds	horse herds
-TRIBE.unknown31c	
-TRIBE.horse_breeding	horse breeding
-TRIBE.silver_base	silver base
-TRIBE.stock.food	food
-TRIBE.stock.sugar	sugar
-TRIBE.stock.tobacco	tobacco
-TRIBE.stock.cotton	cotton
-TRIBE.stock.furs	furs
-TRIBE.stock.lumber	lumber
-TRIBE.stock.ore	ore
-TRIBE.stock.silver	silver
-TRIBE.stock.horses	horses
-TRIBE.stock.rum	rum
-TRIBE.stock.cigars	cigars
-TRIBE.stock.cloth	cloth
-TRIBE.stock.coats	coats
-TRIBE.stock.trade_goods	trade goods
-TRIBE.stock.tools	tools
-TRIBE.stock.muskets	muskets
-TRIBE.mood	mood
-TRIBE.calm	calm
-TRIBE.relation_by_nations.attitude?	
-TRIBE.relation_by_nations.status	status
-TRIBE.relation_by_nations.unused	
-TRIBE.unknown33	
-TRIBE.alarm_by_player	alarm by player
-STUFF.leader_traits	leader traits
-STUFF.nation_unit_count.english	english
-STUFF.nation_unit_count.french	french
-STUFF.nation_unit_count.spanish	spanish
-STUFF.nation_unit_count.dutch	dutch
-STUFF.nation_colony_count.english	english
-STUFF.nation_colony_count.french	french
-STUFF.nation_colony_count.spanish	spanish
-STUFF.nation_colony_count.dutch	dutch
-STUFF.nation_free_colonists.english	english
-STUFF.nation_free_colonists.french	french
-STUFF.nation_free_colonists.spanish	spanish
-STUFF.nation_free_colonists.dutch	dutch
-STUFF.total_colonies_population.english	english
-STUFF.total_colonies_population.french	french
-STUFF.total_colonies_population.spanish	spanish
-STUFF.total_colonies_population.dutch	dutch
-STUFF.foreign_affairs_report.population	population
-STUFF.foreign_affairs_report.nation_land_strength.english	english
-STUFF.foreign_affairs_report.nation_land_strength.french	french
-STUFF.foreign_affairs_report.nation_land_strength.spanish	spanish
-STUFF.foreign_affairs_report.nation_land_strength.dutch	dutch
-STUFF.foreign_affairs_report.merchant_marine	merchant marine
-STUFF.foreign_affairs_report.ship_counts	See supplemental-info.md for details
-STUFF.military_power	military power
-STUFF.armed_ship_count	armed ship count
-STUFF.ai_military_target	ai military target
-STUFF.nation_strength	nation strength
-STUFF.unit_tally	unit tally
-STUFF.region_settlement_count	region settlement count
-STUFF.region_flags	region flags
-STUFF.region_unit_count	region unit count
-STUFF.region_colony_count	region colony count
-STUFF.region_available_strength	region available strength
-STUFF.region_population	region population
-STUFF.region_defensive_strength	region defensive strength
-STUFF.region_offensive_strength	region offensive strength
-STUFF.average_colony_size	average colony size
-STUFF.show_colony_prod_quantities	show colony prod quantities
-STUFF.tribe_strength.inca	inca
-STUFF.tribe_strength.aztec	aztec
-STUFF.tribe_strength.arawak	arawak
-STUFF.tribe_strength.iroquois	iroquois
-STUFF.tribe_strength.cherokee	cherokee
-STUFF.tribe_strength.apache	apache
-STUFF.tribe_strength.sioux	sioux
-STUFF.tribe_strength.tupi	tupi
-STUFF.tribe_population.inca	inca
-STUFF.tribe_population.aztec	aztec
-STUFF.tribe_population.arawak	arawak
-STUFF.tribe_population.iroquois	iroquois
-STUFF.tribe_population.cherokee	cherokee
-STUFF.tribe_population.apache	apache
-STUFF.tribe_population.sioux	sioux
-STUFF.tribe_population.tupi	tupi
-STUFF.tribe_dwelling_count.inca	inca
-STUFF.tribe_dwelling_count.aztec	aztec
-STUFF.tribe_dwelling_count.arawak	arawak
-STUFF.tribe_dwelling_count.iroquois	iroquois
-STUFF.tribe_dwelling_count.cherokee	cherokee
-STUFF.tribe_dwelling_count.apache	apache
-STUFF.tribe_dwelling_count.sioux	sioux
-STUFF.tribe_dwelling_count.tupi	tupi
-STUFF.tribe_region_strength	tribe region strength
-STUFF.white_box_x	white selector square x (though it is not always visible).
-STUFF.white_box_y	white selector square y (though it is not always visible).
-STUFF.zoom_level	zoom level
-STUFF.viewport_x	viewport x
-STUFF.viewport_y	viewport y
-TILE.tile	tile
-TILE.hill_river	hill river
-MASK.has_unit	has unit
-MASK.has_city	has city
-MASK.suppress	See supplemental info for more information.
-MASK.road	road
-MASK.purchased	purchased
-MASK.pacific	pacific
-MASK.plowed	plowed
-MASK.unused	
-PATH.region_id	region id
-PATH.visitor_nation	also used to suppress an LCR that was visited.
-SEEN.score	after declaration many of these get edited, not yet sure why.
-SEEN.vis2en	vis2en
-SEEN.vis2fr	vis2fr
-SEEN.vis2sp	vis2sp
-SEEN.vis2du	vis2du
-CONNECTIVITY.sea_lane_connectivity.north	north
-CONNECTIVITY.sea_lane_connectivity.neast	neast
-CONNECTIVITY.sea_lane_connectivity.east	east
-CONNECTIVITY.sea_lane_connectivity.seast	seast
-CONNECTIVITY.sea_lane_connectivity.south	south
-CONNECTIVITY.sea_lane_connectivity.swest	swest
-CONNECTIVITY.sea_lane_connectivity.west	west
-CONNECTIVITY.sea_lane_connectivity.nwest	nwest
-CONNECTIVITY.land_connectivity.north	north
-CONNECTIVITY.land_connectivity.neast	neast
-CONNECTIVITY.land_connectivity.east	east
-CONNECTIVITY.land_connectivity.seast	seast
-CONNECTIVITY.land_connectivity.south	south
-CONNECTIVITY.land_connectivity.swest	swest
-CONNECTIVITY.land_connectivity.west	west
-CONNECTIVITY.land_connectivity.nwest	nwest
-region_farmland	region farmland
-region_size	region size
-random_state	random state
-seed_base	seed base
-prime_resource_seed	Seed for prime resources and lost city rumors.
-TRADE_ROUTE.name	name
-TRADE_ROUTE.land_or_sea	land or sea
-TRADE_ROUTE.stops_count	how many of the 4 hard-coded stops below are actually used/active.
-TRADE_ROUTE.stops.colony_index	corresponds to colony index in COLONY list, 999 for European harbor.
-TRADE_ROUTE.stops.loads_and_unloads_count.unloads_count	unloads count
-TRADE_ROUTE.stops.loads_and_unloads_count.loads_count	loads count
-TRADE_ROUTE.stops.loads_cargo.cargo_1	cargo 1
-TRADE_ROUTE.stops.loads_cargo.cargo_2	cargo 2
-TRADE_ROUTE.stops.loads_cargo.cargo_3	cargo 3
-TRADE_ROUTE.stops.loads_cargo.cargo_4	cargo 4
-TRADE_ROUTE.stops.loads_cargo.cargo_5	cargo 5
-TRADE_ROUTE.stops.loads_cargo.cargo_6	cargo 6
-TRADE_ROUTE.stops.unloads_cargo.cargo_1	cargo 1
-TRADE_ROUTE.stops.unloads_cargo.cargo_2	cargo 2
-TRADE_ROUTE.stops.unloads_cargo.cargo_3	cargo 3
-TRADE_ROUTE.stops.unloads_cargo.cargo_4	cargo 4
-TRADE_ROUTE.stops.unloads_cargo.cargo_5	cargo 5
-TRADE_ROUTE.stops.unloads_cargo.cargo_6	cargo 6
-TRADE_ROUTE.stops.unknown47	
+JSON path                                                                   Description
+=====================================================================================================================================================================================================================
+HEADER.colonize                                                             a constant string
+HEADER.unknown00                                                            
+HEADER.map_size_x                                                           map size x
+HEADER.map_size_y                                                           map size y
+HEADER.tutorial_help.hint_pioneer                                           Triggered the first time a pioneer asks for orders, gives hints regarding pioneers and colony placement.
+HEADER.tutorial_help.hint_soldier                                           Triggered the first time a soldier asks for orders.
+HEADER.tutorial_help.unknown02                                              
+HEADER.tutorial_help.hint_new_colonist_in_colony                            Message shown the first time a new colonist arrives in a colony (typically from Europe, via ship).
+HEADER.tutorial_help.hint_food_deficit                                      Shown in a colony the first time there is a food deficit.
+HEADER.tutorial_help.hint_harbor                                            Hint message that appears the first time a ship arrives in harbor.
+HEADER.tutorial_help.unknown06                                              
+HEADER.tutorial_help.hint_native_convert                                    Triggered on first native convert (due to a mission), explains what a convert is.
+HEADER.unknown03                                                            
+HEADER.game_flags_1.independence_declared                                   independence declared
+HEADER.game_flags_1.deploy_intervention_force                               When true, a segment of the intervention force will be deployed each turn until it has all arrived.
+HEADER.game_flags_1.independence_war_intro                                  Gave the player some hint messages regarding the war of independence.  Happens on the second turn after declaration.
+HEADER.game_flags_1.won_independence                                        won independence
+HEADER.game_flags_1.score_sequence_done                                     Gets set to true after the final score is computed, recorded, and the player is shown their rankings.
+HEADER.game_flags_1.ref_will_forfeight                                      When true, the REF forces are considered to have been defeated, even if there are some remaining.
+HEADER.game_flags_1.ref_captured_colony                                     Seems to be set the first time the REF captures a colony, but not sure of its purpose.
+HEADER.game_flags_1.tutorial_hints                                          tutorial hints
+HEADER.game_flags_1.disable_water_color_cycling                             disable water color cycling
+HEADER.game_flags_1.combat_analysis                                         combat analysis
+HEADER.game_flags_1.autosave                                                autosave
+HEADER.game_flags_1.end_of_turn                                             end of turn
+HEADER.game_flags_1.fast_piece_slide                                        fast piece slide
+HEADER.game_flags_1.cheats_enabled                                          cheats enabled
+HEADER.game_flags_1.show_foreign_moves                                      show foreign moves
+HEADER.game_flags_1.show_indian_moves                                       show indian moves
+HEADER.colony_report_options_to_disable.labels_on_cargo_and_terrain         labels on cargo and terrain
+HEADER.colony_report_options_to_disable.labels_on_buildings                 labels on buildings
+HEADER.colony_report_options_to_disable.report_new_cargos_available         report new cargos available
+HEADER.colony_report_options_to_disable.report_inefficient_government       report inefficient government
+HEADER.colony_report_options_to_disable.report_tools_needed_for_production  report tools needed for production
+HEADER.colony_report_options_to_disable.report_raw_materials_shortages      report raw materials shortages
+HEADER.colony_report_options_to_disable.report_food_shortages               report food shortages
+HEADER.colony_report_options_to_disable.report_when_colonists_trained       report when colonists trained
+HEADER.colony_report_options_to_disable.report_sons_of_liberty_membership   report sons of liberty membership
+HEADER.colony_report_options_to_disable.report_rebel_majorities             report rebel majorities
+HEADER.colony_report_options_to_disable.unused03                            
+HEADER.game_flags_2.how_to_win                                              Set to true after showing the message that gets displayed after the player re-captures a colony from the REF, which explains how to win.
+HEADER.game_flags_2.background_music                                        background music
+HEADER.game_flags_2.event_music                                             event music
+HEADER.game_flags_2.sound_effects                                           sound effects
+HEADER.game_flags_2.hint_how_to_move_ship                                   Initial hint on how to move the first ship on first turn.
+HEADER.game_flags_2.unknown_hint01                                          
+HEADER.game_flags_2.hint_lumber_abundance                                   Message saying that there is an abundance of lumber in the area and so it is a good spot for a colony.
+HEADER.game_flags_2.hint_colony_view                                        Initial intro message upon opening first colony screen.
+HEADER.game_flags_2.hint_dock_units_waiting                                 Hint saying that there are units waiting on the dock and how to fetch them.
+HEADER.game_flags_2.hint_full_cargo                                         Message shown when a full cargo of something is reached in a colony, explaining how to take it to Europe to sell it.
+HEADER.game_flags_2.hint_build_stockade                                     Message shown the first time a colony population hits three, instructing on how to build a Stockade.
+HEADER.game_flags_2.hint_free_colonist                                      Shown the first time a Free Colonist asks for orders, explains that he can be moved into a native village to gain a specialty.
+HEADER.game_flags_2.unknown_hint08                                          
+HEADER.game_flags_2.unknown_hint09                                          
+HEADER.game_flags_2.hint_ship_valuable                                      Message saying 'Our ship is one of our most valuable units...'
+HEADER.game_flags_2.hint_ship_in_colony                                     Message about cargo the first time a ship arrives in a colony.
+HEADER.america_map                                                          Map selection: random map (0) or America (1).
+HEADER.year                                                                 year
+HEADER.season                                                               season
+HEADER.turn                                                                 turn
+HEADER.tile_selection_mode                                                  Unit control (0) or free map cursor/view mode (1).
+HEADER.active_unit                                                          index of an active unit in UNITs section, or -1 if none.
+HEADER.nation_turn                                                          nation turn
+HEADER.curr_nation_map_view                                                 curr nation map view
+HEADER.human_player                                                         human player
+HEADER.dwelling_count                                                       tribes count, saving to meta for later use
+HEADER.unit_count                                                           units count, saving to meta for later use
+HEADER.colony_count                                                         colonies count, saving to meta for later use
+HEADER.trade_route_count                                                    trade route count
+HEADER.show_entire_map                                                      show entire map
+HEADER.fixed_nation_map_view                                                Set only if a specific nation is chosen from the Cheat->Reveal Map menu; otherwise None
+HEADER.difficulty                                                           difficulty
+HEADER.year_high                                                            Political event state before independence; century of declaration afterwards.
+HEADER.year_low                                                             Political event state before independence; year within century of declaration afterwards.
+HEADER.founding_father                                                      Owning nation for each of the 25 Founding Fathers; FF means unclaimed.
+HEADER.game_in_progress                                                     game in progress
+HEADER.human_turn_active                                                    human turn active
+HEADER.end_of_turn_sign                                                     end of turn sign
+HEADER.war_started                                                          war started
+HEADER.rebel_sentiment_report                                               0-100, displayed in continental congress report for all players.
+HEADER.mother_country                                                       mother country
+HEADER.intervention_nation                                                  intervention nation
+HEADER.mercenary_nation                                                     mercenary nation
+HEADER.last_reported_rebel_sentiment                                        Most recent reported rebel sentiment divided by 10.  Likely used to schedule notifications about changes in rebel sentiment.
+HEADER.expeditionary_force.regulars                                         regulars
+HEADER.expeditionary_force.dragoons                                         dragoons
+HEADER.expeditionary_force.man-o-wars                                       man-o-wars
+HEADER.expeditionary_force.artillery                                        artillery
+HEADER.backup_force.regulars                                                regulars
+HEADER.backup_force.dragoons                                                dragoons
+HEADER.backup_force.man-o-wars                                              man-o-wars
+HEADER.backup_force.artillery                                               artillery
+HEADER.price_group_state.unused1                                            the game updates these, but they appear otherwise unused.
+HEADER.price_group_state.rum                                                used as part of rum's internal price group state.
+HEADER.price_group_state.cigars                                             used as part of cigars' internal price group state.
+HEADER.price_group_state.cloth                                              used as part of cloth's internal price group state.
+HEADER.price_group_state.coats                                              used as part of coats' internal price group state.
+HEADER.price_group_state.unused2                                            the game updates these, but they appear otherwise unused.
+HEADER.event.discovery_of_the_new_world                                     discovery of the new world
+HEADER.event.building_a_colony                                              building a colony
+HEADER.event.meeting_the_natives                                            meeting the natives
+HEADER.event.the_aztec_empire                                               the aztec empire
+HEADER.event.the_inca_nation                                                the inca nation
+HEADER.event.discovery_of_the_pacific_ocean                                 discovery of the pacific ocean
+HEADER.event.entering_indian_village                                        entering indian village
+HEADER.event.the_fountain_of_youth                                          the fountain of youth
+HEADER.event.cargo_from_the_new_world                                       cargo from the new world
+HEADER.event.meeting_fellow_europeans                                       meeting fellow europeans
+HEADER.event.colony_burning                                                 colony burning
+HEADER.event.colony_destroyed                                               colony destroyed
+HEADER.event.indian_raid                                                    indian raid
+HEADER.event.woodcut14                                                      woodcut14
+HEADER.event.woodcut15                                                      woodcut15
+HEADER.event.woodcut16                                                      woodcut16
+HEADER.unknown05                                                            
+PLAYER.name                                                                 name
+PLAYER.country_name                                                         country name
+PLAYER.player_flags.unknown06a                                              
+PLAYER.player_flags.named_new_world                                         the country_name field has been populated; only used for human player.
+PLAYER.control                                                              control
+PLAYER.founded_colonies                                                     Number of colony names consumed.
+OTHER.map_center_x                                                          map center x
+OTHER.map_center_y                                                          map center y
+OTHER.zoom                                                                  Map zoom index 0–3 (100%, 50%, 25%, 12.5%).
+COLONY.x, y                                                                 x, y
+COLONY.name                                                                 name
+COLONY.nation_id                                                            nation id
+COLONY.ai_flags                                                             ai flags
+COLONY.colony_flags.tory_uprising                                           set when there is a Tory Uprising in a colony so that it won't happen again in that colony.
+COLONY.colony_flags.level2_sol_bonus                                        received at 100% SoL membership.
+COLONY.colony_flags.level1_sol_bonus                                        received at 50% SoL membership.
+COLONY.colony_flags.inefficient_govt_notified                               The player has been notified that this colony has an inefficient government.
+COLONY.colony_flags.unknown04                                               
+COLONY.colony_flags.unknown05                                               
+COLONY.colony_flags.port_colony                                             True when the colony has sea lane access.
+COLONY.colony_flags.construction_complete_blinking                          construction complete blinking
+COLONY.ai_plan_flags                                                        ai plan flags
+COLONY.desired_defenders_threat                                             desired defenders threat
+COLONY.population                                                           population
+COLONY.occupation                                                           occupation
+COLONY.profession                                                           profession
+COLONY.teaching_progress.dur_1                                              dur 1
+COLONY.teaching_progress.dur_2                                              dur 2
+COLONY.tiles.tile_N                                                         tile N
+COLONY.tiles.tile_E                                                         tile E
+COLONY.tiles.tile_S                                                         tile S
+COLONY.tiles.tile_W                                                         tile W
+COLONY.tiles.tile_NW                                                        tile NW
+COLONY.tiles.tile_NE                                                        tile NE
+COLONY.tiles.tile_SE                                                        tile SE
+COLONY.tiles.tile_SW                                                        tile SW
+COLONY.other_worker_slots                                                   other worker slots
+COLONY.buildings.fortification                                              fortification
+COLONY.buildings.armory                                                     armory
+COLONY.buildings.docks                                                      docks
+COLONY.buildings.town_hall                                                  town hall
+COLONY.buildings.schoolhouse                                                schoolhouse
+COLONY.buildings.warehouse                                                  warehouse
+COLONY.buildings.unused05a                                                  
+COLONY.buildings.stables                                                    stables
+COLONY.buildings.custom_house                                               custom house
+COLONY.buildings.printing_press                                             printing press
+COLONY.buildings.weavers_house                                              weavers house
+COLONY.buildings.tobacconists_house                                         tobacconists house
+COLONY.buildings.rum_distillers_house                                       rum distillers house
+COLONY.buildings.capitol (unused)                                           
+COLONY.buildings.fur_traders_house                                          fur traders house
+COLONY.buildings.carpenters_shop                                            carpenters shop
+COLONY.buildings.church                                                     church
+COLONY.buildings.blacksmiths_house                                          blacksmiths house
+COLONY.buildings.unused05b                                                  
+COLONY.custom_house_flags.food                                              food
+COLONY.custom_house_flags.sugar                                             sugar
+COLONY.custom_house_flags.tobacco                                           tobacco
+COLONY.custom_house_flags.cotton                                            cotton
+COLONY.custom_house_flags.furs                                              furs
+COLONY.custom_house_flags.lumber                                            lumber
+COLONY.custom_house_flags.ore                                               ore
+COLONY.custom_house_flags.silver                                            silver
+COLONY.custom_house_flags.horses                                            horses
+COLONY.custom_house_flags.rum                                               rum
+COLONY.custom_house_flags.cigars                                            cigars
+COLONY.custom_house_flags.cloth                                             cloth
+COLONY.custom_house_flags.coats                                             coats
+COLONY.custom_house_flags.trade_goods                                       trade goods
+COLONY.custom_house_flags.tools                                             tools
+COLONY.custom_house_flags.muskets                                           muskets
+COLONY.ai_idle_turns                                                        ai idle turns
+COLONY.wanted_goods                                                         Commodity requested by AI colony; FF means none.
+COLONY.desired_defenders                                                    desired defenders
+COLONY.turns_since_ship                                                     turns since ship
+COLONY.colony_changed                                                       colony changed
+COLONY.hammers                                                              hammers
+COLONY.building_in_production                                               building in production
+COLONY.warehouse_level                                                      normally can be 0, 1 (for wh) or 2 (for wh exp), but can be manually set to any value
+COLONY.capitols                                                             capitols
+COLONY.depletion_counter                                                    when this hits 50 the silver/minerals resources being worked in the colony will deplete.
+COLONY.bonus_hammers                                                        bonus hammers
+COLONY.stock.food                                                           food
+COLONY.stock.sugar                                                          sugar
+COLONY.stock.tobacco                                                        tobacco
+COLONY.stock.cotton                                                         cotton
+COLONY.stock.furs                                                           furs
+COLONY.stock.lumber                                                         lumber
+COLONY.stock.ore                                                            ore
+COLONY.stock.silver                                                         silver
+COLONY.stock.horses                                                         horses
+COLONY.stock.rum                                                            rum
+COLONY.stock.cigars                                                         cigars
+COLONY.stock.cloth                                                          cloth
+COLONY.stock.coats                                                          coats
+COLONY.stock.trade_goods                                                    trade goods
+COLONY.stock.tools                                                          tools
+COLONY.stock.muskets                                                        muskets
+COLONY.population_on_map.for english                                        for english
+COLONY.population_on_map.for french                                         for french
+COLONY.population_on_map.for spanish                                        for spanish
+COLONY.population_on_map.for dutch                                          for dutch
+COLONY.fortification_on_map.for english                                     for english
+COLONY.fortification_on_map.for french                                      for french
+COLONY.fortification_on_map.for spanish                                     for spanish
+COLONY.fortification_on_map.for dutch                                       for dutch
+COLONY.rebel_dividend                                                       rebel dividend
+COLONY.rebel_divisor                                                        rebel divisor
+UNIT.x, y                                                                   x, y
+UNIT.type                                                                   type
+UNIT.nation_info.nation_id                                                  nation id
+UNIT.nation_info.vis_to_english                                             vis to english
+UNIT.nation_info.vis_to_french                                              vis to french
+UNIT.nation_info.vis_to_spanish                                             vis to spanish
+UNIT.nation_info.vis_to_dutch                                               vis to dutch
+UNIT.unit_flags.unknown15a                                                  
+UNIT.unit_flags.damaged                                                     Applies to artillery and ships.
+UNIT.moves                                                                  'moves' count already made. One 'move' is one move by road
+UNIT.origin_settlement                                                      origin settlement
+UNIT.ai_plan_mode                                                           Unit planning modes flag character (ASCII). Holds 'E' when unit is in goto mode to Europe.
+UNIT.orders                                                                 orders
+UNIT.goto_x                                                                 goto x
+UNIT.goto_y                                                                 goto y
+UNIT.goto_last_moved_attempted                                              For a human unit with either Goto orders or Trade Route orders, OR for AI units, this gives the direction that the unit last moved OR at least attempted to move (e.g. maybe it ran out of movement points so not actually moved). When it didn't even attempt to move, it will be 'center'.
+UNIT.holds_occupied                                                         holds occupied
+UNIT.cargo_items.cargo_1                                                    cargo 1
+UNIT.cargo_items.cargo_2                                                    cargo 2
+UNIT.cargo_hold                                                             last number contains pioneer tool count.
+UNIT.unit_timer                                                             Overloaded work, voyage, repair, conversion or native AI timer.
+UNIT.auxiliary_data                                                         May contain unit profession, treasure amount, or trade route state. See supplemental-info.md for info for details.
+UNIT.transport_chain.next_unit_idx                                          next unit idx
+UNIT.transport_chain.prev_unit_idx                                          prev unit idx
+NATION.nation_flags.unknown19a                                              
+NATION.nation_flags.granted_independence                                    for AI players when they are granted independence.
+NATION.nation_flags.promoted_continental_units                              This gets set when units are promoted to continental status, which happens on the turn after declaration. If it is set manually before that time then the promotion will be skipped.
+NATION.nation_flags.unknown19b                                              
+NATION.nation_flags.immigration_started                                     set to true when the first immigrant appears on the dock from cross production. Not clear what the use is.
+NATION.nation_flags.unknown19c                                              
+NATION.tax_rate                                                             tax rate
+NATION.recruit                                                              recruit
+NATION.grants_taken                                                         grants taken
+NATION.recruit_count                                                        recruit count
+NATION.founding_fathers.adam_smith                                          adam smith
+NATION.founding_fathers.jakob_fugger                                        jakob fugger
+NATION.founding_fathers.peter_minuit                                        peter minuit
+NATION.founding_fathers.peter_stuyvesant                                    peter stuyvesant
+NATION.founding_fathers.jan_de_witt                                         jan de witt
+NATION.founding_fathers.ferdinand_magellan                                  ferdinand magellan
+NATION.founding_fathers.francisco_coronado                                  francisco coronado
+NATION.founding_fathers.hernando_de_soto                                    hernando de soto
+NATION.founding_fathers.henry_hudson                                        henry hudson
+NATION.founding_fathers.sieur_de_la_salle                                   sieur de la salle
+NATION.founding_fathers.hernan_cortes                                       hernan cortes
+NATION.founding_fathers.george_washington                                   george washington
+NATION.founding_fathers.paul_revere                                         paul revere
+NATION.founding_fathers.francis_drake                                       francis drake
+NATION.founding_fathers.john_paul_jones                                     john paul jones
+NATION.founding_fathers.thomas_jefferson                                    thomas jefferson
+NATION.founding_fathers.pocahontas                                          pocahontas
+NATION.founding_fathers.thomas_paine                                        thomas paine
+NATION.founding_fathers.simon_bolivar                                       simon bolivar
+NATION.founding_fathers.benjamin_franklin                                   benjamin franklin
+NATION.founding_fathers.william_brewster                                    william brewster
+NATION.founding_fathers.william_penn                                        william penn
+NATION.founding_fathers.jean_de_brebeuf                                     jean de brebeuf
+NATION.founding_fathers.juan_de_sepulveda                                   juan de sepulveda
+NATION.founding_fathers.bartolme_de_las_casas                               bartolme de las casas
+NATION.founding_fathers.unknown00                                           
+NATION.padding_0b                                                           
+NATION.liberty_bells_total                                                  liberty bells total
+NATION.liberty_bells_last_turn                                              liberty bells last turn
+NATION.last_tax_delta                                                       last tax delta
+NATION.next_founding_father                                                 index of founding father currently in progress, or -1 if none.
+NATION.founding_father_count                                                founding father count
+NATION.padding_15                                                           
+NATION.prob_founding_father_count_end                                       prob founding father count end
+NATION.villages_burned                                                      villages burned
+NATION.rebel_sentiment                                                      0-100, rebel sentiment for nation. Computed each turn, but appears unused; instead rebel_sentiment_report in the header is used for all nations.
+NATION.total_rebels_last_report                                             Tracks the last rebel count reported for the nation when it is AI (only).  After the AI nation is granted independence this stops getting updated. Note this is only for reporting; the actual value is likely computed from rebel_sentiment.
+NATION.unknown23a                                                           
+NATION.padding_1d                                                           
+NATION.artillery_bought_count                                               artillery bought count
+NATION.boycott_bitmap.food                                                  food
+NATION.boycott_bitmap.sugar                                                 sugar
+NATION.boycott_bitmap.tobacco                                               tobacco
+NATION.boycott_bitmap.cotton                                                cotton
+NATION.boycott_bitmap.furs                                                  furs
+NATION.boycott_bitmap.lumber                                                lumber
+NATION.boycott_bitmap.ore                                                   ore
+NATION.boycott_bitmap.silver                                                silver
+NATION.boycott_bitmap.horses                                                horses
+NATION.boycott_bitmap.rum                                                   rum
+NATION.boycott_bitmap.cigars                                                cigars
+NATION.boycott_bitmap.cloth                                                 cloth
+NATION.boycott_bitmap.coats                                                 coats
+NATION.boycott_bitmap.trade_goods                                           trade goods
+NATION.boycott_bitmap.tools                                                 tools
+NATION.boycott_bitmap.muskets                                               muskets
+NATION.royal_money                                                          King's budget for expeditionary force expansion. Increased each turn as well as through tax revenue; a new unit is added when it reaches 1800.
+NATION.player_total_income                                                  Cumulative after-tax income for player. Never decreases. Might be unused.
+NATION.gold                                                                 gold
+NATION.current_crosses                                                      current crosses
+NATION.needed_crosses                                                       needed crosses
+NATION.point_return_from_europe                                             point return from europe
+NATION.relation_by_nations.attitude?                                        
+NATION.relation_by_nations.status                                           status
+NATION.relation_by_nations.irritated_by_piracy                              irritated by piracy
+NATION.relation_by_indian.attitude?                                         
+NATION.relation_by_indian.status                                            status
+NATION.relation_by_indian.unused                                            
+NATION.diplomacy_timers                                                     diplomacy timers
+NATION.nation_seed                                                          nation seed
+NATION.nation_seed_increment                                                nation seed increment
+NATION.last_colony_founding_turn                                            last colony founding turn
+NATION.artillery_credit                                                     artillery credit
+NATION.musket_reserve                                                       musket reserve
+NATION.horse_reserve                                                        horse reserve
+NATION.trade.euro_price                                                     euro price
+NATION.trade.intrinsic_volume.food                                          food
+NATION.trade.intrinsic_volume.sugar                                         sugar
+NATION.trade.intrinsic_volume.tobacco                                       tobacco
+NATION.trade.intrinsic_volume.cotton                                        cotton
+NATION.trade.intrinsic_volume.furs                                          furs
+NATION.trade.intrinsic_volume.lumber                                        lumber
+NATION.trade.intrinsic_volume.ore                                           ore
+NATION.trade.intrinsic_volume.silver                                        silver
+NATION.trade.intrinsic_volume.horses                                        horses
+NATION.trade.intrinsic_volume.rum                                           rum
+NATION.trade.intrinsic_volume.cigars                                        cigars
+NATION.trade.intrinsic_volume.cloth                                         cloth
+NATION.trade.intrinsic_volume.coats                                         coats
+NATION.trade.intrinsic_volume.trade_goods                                   trade goods
+NATION.trade.intrinsic_volume.tools                                         tools
+NATION.trade.intrinsic_volume.muskets                                       muskets
+NATION.trade.gold                                                           gold
+NATION.trade.tons_traded                                                    tons traded
+NATION.trade.tons_traded2                                                   tons traded2
+DWELLING.x, y                                                               x, y
+DWELLING.nation_id                                                          nation id
+DWELLING.BLCS.brave_missing                                                 brave missing
+DWELLING.BLCS.learned                                                       learned
+DWELLING.BLCS.capital                                                       capital
+DWELLING.BLCS.scouted                                                       scouted
+DWELLING.BLCS.unused09                                                      
+DWELLING.population                                                         population
+DWELLING.mission.nation_id                                                  nation id
+DWELLING.mission.expert                                                     expert
+DWELLING.mission.unknown                                                    
+DWELLING.growth_counter                                                     growth counter
+DWELLING.refused                                                            Refusal state; exact semantics unresolved.
+DWELLING.last_bought                                                        last bought
+DWELLING.last_sold                                                          last sold
+DWELLING.alarm.friction                                                     friction
+DWELLING.alarm.attacks                                                      attacks
+TRIBE.capitol (x, y)                                                        capitol (x, y)
+TRIBE.tech                                                                  tech
+TRIBE.tribe_flags.unknown01                                                 
+TRIBE.tribe_flags.joined_ref                                                The tribe has joined forces with the REF.
+TRIBE.tribe_flags.unknown02                                                 
+TRIBE.tribe_flags.extinct                                                   extinct
+TRIBE.unknown31b                                                            
+TRIBE.muskets                                                               not including muskets equipped by braves
+TRIBE.horse_herds                                                           horse herds
+TRIBE.unknown31c                                                            
+TRIBE.horse_breeding                                                        horse breeding
+TRIBE.silver_base                                                           silver base
+TRIBE.stock.food                                                            food
+TRIBE.stock.sugar                                                           sugar
+TRIBE.stock.tobacco                                                         tobacco
+TRIBE.stock.cotton                                                          cotton
+TRIBE.stock.furs                                                            furs
+TRIBE.stock.lumber                                                          lumber
+TRIBE.stock.ore                                                             ore
+TRIBE.stock.silver                                                          silver
+TRIBE.stock.horses                                                          horses
+TRIBE.stock.rum                                                             rum
+TRIBE.stock.cigars                                                          cigars
+TRIBE.stock.cloth                                                           cloth
+TRIBE.stock.coats                                                           coats
+TRIBE.stock.trade_goods                                                     trade goods
+TRIBE.stock.tools                                                           tools
+TRIBE.stock.muskets                                                         muskets
+TRIBE.mood                                                                  mood
+TRIBE.calm                                                                  calm
+TRIBE.relation_by_nations.attitude?                                         
+TRIBE.relation_by_nations.status                                            status
+TRIBE.relation_by_nations.unused                                            
+TRIBE.unknown33                                                             
+TRIBE.alarm_by_player                                                       alarm by player
+STUFF.leader_traits                                                         leader traits
+STUFF.nation_unit_count.english                                             english
+STUFF.nation_unit_count.french                                              french
+STUFF.nation_unit_count.spanish                                             spanish
+STUFF.nation_unit_count.dutch                                               dutch
+STUFF.nation_colony_count.english                                           english
+STUFF.nation_colony_count.french                                            french
+STUFF.nation_colony_count.spanish                                           spanish
+STUFF.nation_colony_count.dutch                                             dutch
+STUFF.nation_free_colonists.english                                         english
+STUFF.nation_free_colonists.french                                          french
+STUFF.nation_free_colonists.spanish                                         spanish
+STUFF.nation_free_colonists.dutch                                           dutch
+STUFF.total_colonies_population.english                                     english
+STUFF.total_colonies_population.french                                      french
+STUFF.total_colonies_population.spanish                                     spanish
+STUFF.total_colonies_population.dutch                                       dutch
+STUFF.foreign_affairs_report.population                                     population
+STUFF.foreign_affairs_report.nation_land_strength.english                   english
+STUFF.foreign_affairs_report.nation_land_strength.french                    french
+STUFF.foreign_affairs_report.nation_land_strength.spanish                   spanish
+STUFF.foreign_affairs_report.nation_land_strength.dutch                     dutch
+STUFF.foreign_affairs_report.merchant_marine                                merchant marine
+STUFF.foreign_affairs_report.ship_counts                                    See supplemental-info.md for details
+STUFF.military_power                                                        military power
+STUFF.armed_ship_count                                                      armed ship count
+STUFF.ai_military_target                                                    ai military target
+STUFF.nation_strength                                                       nation strength
+STUFF.unit_tally                                                            unit tally
+STUFF.region_settlement_count                                               region settlement count
+STUFF.region_flags                                                          region flags
+STUFF.region_unit_count                                                     region unit count
+STUFF.region_colony_count                                                   region colony count
+STUFF.region_available_strength                                             region available strength
+STUFF.region_population                                                     region population
+STUFF.region_defensive_strength                                             region defensive strength
+STUFF.region_offensive_strength                                             region offensive strength
+STUFF.average_colony_size                                                   average colony size
+STUFF.show_colony_prod_quantities                                           show colony prod quantities
+STUFF.tribe_strength.inca                                                   inca
+STUFF.tribe_strength.aztec                                                  aztec
+STUFF.tribe_strength.arawak                                                 arawak
+STUFF.tribe_strength.iroquois                                               iroquois
+STUFF.tribe_strength.cherokee                                               cherokee
+STUFF.tribe_strength.apache                                                 apache
+STUFF.tribe_strength.sioux                                                  sioux
+STUFF.tribe_strength.tupi                                                   tupi
+STUFF.tribe_population.inca                                                 inca
+STUFF.tribe_population.aztec                                                aztec
+STUFF.tribe_population.arawak                                               arawak
+STUFF.tribe_population.iroquois                                             iroquois
+STUFF.tribe_population.cherokee                                             cherokee
+STUFF.tribe_population.apache                                               apache
+STUFF.tribe_population.sioux                                                sioux
+STUFF.tribe_population.tupi                                                 tupi
+STUFF.tribe_dwelling_count.inca                                             inca
+STUFF.tribe_dwelling_count.aztec                                            aztec
+STUFF.tribe_dwelling_count.arawak                                           arawak
+STUFF.tribe_dwelling_count.iroquois                                         iroquois
+STUFF.tribe_dwelling_count.cherokee                                         cherokee
+STUFF.tribe_dwelling_count.apache                                           apache
+STUFF.tribe_dwelling_count.sioux                                            sioux
+STUFF.tribe_dwelling_count.tupi                                             tupi
+STUFF.tribe_region_strength                                                 tribe region strength
+STUFF.white_box_x                                                           white selector square x (though it is not always visible).
+STUFF.white_box_y                                                           white selector square y (though it is not always visible).
+STUFF.zoom_level                                                            Current map zoom index 0–3 (100%, 50%, 25%, 12.5%).
+STUFF.viewport_x                                                            viewport x
+STUFF.viewport_y                                                            viewport y
+TILE.tile                                                                   tile
+TILE.hill_river                                                             hill river
+MASK.has_unit                                                               has unit
+MASK.has_city                                                               has city
+MASK.suppress                                                               See supplemental info for more information.
+MASK.road                                                                   road
+MASK.purchased                                                              purchased
+MASK.pacific                                                                pacific
+MASK.plowed                                                                 plowed
+MASK.unused                                                                 
+PATH.region_id                                                              region id
+PATH.visitor_nation                                                         also used to suppress an LCR that was visited.
+SEEN.score                                                                  after declaration many of these get edited, not yet sure why.
+SEEN.vis2en                                                                 vis2en
+SEEN.vis2fr                                                                 vis2fr
+SEEN.vis2sp                                                                 vis2sp
+SEEN.vis2du                                                                 vis2du
+CONNECTIVITY.sea_lane_connectivity.north                                    north
+CONNECTIVITY.sea_lane_connectivity.neast                                    neast
+CONNECTIVITY.sea_lane_connectivity.east                                     east
+CONNECTIVITY.sea_lane_connectivity.seast                                    seast
+CONNECTIVITY.sea_lane_connectivity.south                                    south
+CONNECTIVITY.sea_lane_connectivity.swest                                    swest
+CONNECTIVITY.sea_lane_connectivity.west                                     west
+CONNECTIVITY.sea_lane_connectivity.nwest                                    nwest
+CONNECTIVITY.land_connectivity.north                                        north
+CONNECTIVITY.land_connectivity.neast                                        neast
+CONNECTIVITY.land_connectivity.east                                         east
+CONNECTIVITY.land_connectivity.seast                                        seast
+CONNECTIVITY.land_connectivity.south                                        south
+CONNECTIVITY.land_connectivity.swest                                        swest
+CONNECTIVITY.land_connectivity.west                                         west
+CONNECTIVITY.land_connectivity.nwest                                        nwest
+region_farmland                                                             region farmland
+region_size                                                                 region size
+random_state                                                                random state
+seed_base                                                                   seed base
+prime_resource_seed                                                         Seed for prime resources and lost city rumors.
+TRADE_ROUTE.name                                                            name
+TRADE_ROUTE.land_or_sea                                                     land or sea
+TRADE_ROUTE.stops_count                                                     how many of the 4 hard-coded stops below are actually used/active.
+TRADE_ROUTE.stops.colony_index                                              corresponds to colony index in COLONY list, 999 for European harbor.
+TRADE_ROUTE.stops.loads_and_unloads_count.unloads_count                     unloads count
+TRADE_ROUTE.stops.loads_and_unloads_count.loads_count                       loads count
+TRADE_ROUTE.stops.loads_cargo.cargo_1                                       cargo 1
+TRADE_ROUTE.stops.loads_cargo.cargo_2                                       cargo 2
+TRADE_ROUTE.stops.loads_cargo.cargo_3                                       cargo 3
+TRADE_ROUTE.stops.loads_cargo.cargo_4                                       cargo 4
+TRADE_ROUTE.stops.loads_cargo.cargo_5                                       cargo 5
+TRADE_ROUTE.stops.loads_cargo.cargo_6                                       cargo 6
+TRADE_ROUTE.stops.unloads_cargo.cargo_1                                     cargo 1
+TRADE_ROUTE.stops.unloads_cargo.cargo_2                                     cargo 2
+TRADE_ROUTE.stops.unloads_cargo.cargo_3                                     cargo 3
+TRADE_ROUTE.stops.unloads_cargo.cargo_4                                     cargo 4
+TRADE_ROUTE.stops.unloads_cargo.cargo_5                                     cargo 5
+TRADE_ROUTE.stops.unloads_cargo.cargo_6                                     cargo 6
+TRADE_ROUTE.stops.unknown47                                                 
